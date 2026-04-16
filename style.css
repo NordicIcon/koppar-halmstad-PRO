@@ -553,11 +553,12 @@ ul, ol { list-style: none; }
 
 @media (max-width: 768px) {
   .hero__content {
-    padding: 120px 0 5rem;  /* top clears navbar */
+    padding: 120px 0 5rem;
     position: relative;
     z-index: 1;
   }
   .hero__bg .img-placeholder { display: none; }
+  .hero__scroll { display: none; }
   .hero__actions {
     display: flex;
     flex-direction: row;
